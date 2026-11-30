@@ -1,14 +1,3 @@
-<h1 align="center">Hi 👋, I'm Maxime Monnier</h1>
-<h3 align="center">Full-stack Developer • React / Laravel •</h3>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/maxime-monnier-9aab73241/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Maxime%20Monnier-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
-
----
-
 ## 👨‍💻 About me
 
 - 🔭 Currently working on **CRM development for insurance**
