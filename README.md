@@ -5,9 +5,6 @@
   <a href="https://www.linkedin.com/in/maxime-monnier-9aab73241/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Maxime%20Monnier-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:maximemonnier39@gmail.com">
-    <img src="https://img.shields.io/badge/Email-maximemonnier39%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
 </p>
 
 ---
